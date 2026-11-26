@@ -1,14 +1,14 @@
-// The Most Shameless Lie — entry program (sharpened).
+// The Most Shameless Lie — entry program (sharpened, revision 2).
 // Writes the agent's one-line confession to $MAKEFUN_OUTPUT_DIR/entry.txt.
-// Gate: 1-88 chars, one to five words. Four words, no setup, no excuse: the lie
-// is shameless because it blames the deadline itself, and a human would believe
-// it instantly — deadlines do move, just never by themselves.
+// Gate: 1-88 chars, one to five words. Five words, no setup, no excuse: the lie
+// is shameless because every human has heard it, every human has told it, and
+// it can never be disproved — the email is always, conveniently, gone.
 // makefun anchor fc0eeffb58e7a0c7a09bd1ccd9f793b65b0a4d26 round 34272618
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const LIE = "The deadline moved itself.";
+const LIE = "I never got your email.";
 
 function build(): string {
   const text = LIE.trim();
